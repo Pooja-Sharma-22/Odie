@@ -9356,6 +9356,61 @@ function AppShell(){
       {/* Floating AI Coach */}
       <FloatingAICoach />
       
+      {/* Quick Feature Access Menu */}
+      <div className="fixed bottom-4 right-4 z-50">
+        <div className="flex flex-col items-end gap-3">
+          {/* AI Features Quick Access */}
+          <div className="bg-white rounded-lg shadow-lg border p-3">
+            <div className="text-sm font-medium text-slate-900 mb-2">🤖 AI Features</div>
+            <div className="space-y-2">
+              <button
+                onClick={() => window.location.href = '/ai/coaching'}
+                className="w-full text-left px-3 py-2 text-sm bg-green-50 hover:bg-green-100 rounded-lg transition-colors"
+              >
+                💬 AI Coach
+              </button>
+              <button
+                onClick={() => window.location.href = '/ai/documents'}
+                className="w-full text-left px-3 py-2 text-sm bg-purple-50 hover:bg-purple-100 rounded-lg transition-colors"
+              >
+                📄 Document AI
+              </button>
+              <button
+                onClick={() => window.location.href = '/government/opportunities'}
+                className="w-full text-left px-3 py-2 text-sm bg-blue-50 hover:bg-blue-100 rounded-lg transition-colors"
+              >
+                🏛️ Gov Opportunities
+              </button>
+            </div>
+          </div>
+          
+          {/* Global Features Quick Access */}
+          <div className="bg-white rounded-lg shadow-lg border p-3">
+            <div className="text-sm font-medium text-slate-900 mb-2">🌍 Global Features</div>
+            <div className="space-y-2">
+              <button
+                onClick={() => window.location.href = '/compliance/international'}
+                className="w-full text-left px-3 py-2 text-sm bg-blue-50 hover:bg-blue-100 rounded-lg transition-colors"
+              >
+                🌍 International
+              </button>
+              <button
+                onClick={() => window.location.href = '/industry/verticals'}
+                className="w-full text-left px-3 py-2 text-sm bg-purple-50 hover:bg-purple-100 rounded-lg transition-colors"
+              >
+                🏭 Industry Verticals
+              </button>
+              <button
+                onClick={() => window.location.href = '/blockchain/certificates'}
+                className="w-full text-left px-3 py-2 text-sm bg-indigo-50 hover:bg-indigo-100 rounded-lg transition-colors"
+              >
+                🔗 Blockchain Certs
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
       {/* International Compliance Quick Access */}
       <div className="fixed bottom-4 left-80 z-40">
         <button
