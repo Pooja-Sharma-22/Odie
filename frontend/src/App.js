@@ -7551,6 +7551,121 @@ function AgencyHome(){
         </div>
       </div>
 
+      {/* Revolutionary AI Features Showcase - Prominently Displayed */}
+      <div className="bg-gradient-to-r from-cyan-50 to-purple-50 rounded-lg border border-cyan-200 p-6 mb-6">
+        <div className="flex items-center justify-between mb-4">
+          <div className="flex items-center gap-3">
+            <div className="p-2 bg-cyan-100 rounded-lg">
+              <svg className="w-5 h-5 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+              </svg>
+            </div>
+            <h3 className="text-lg font-semibold text-slate-900">🤖 Revolutionary AI Features</h3>
+          </div>
+          <span className="bg-cyan-600 text-white px-3 py-1 rounded-full text-sm font-medium">Next-Gen AI</span>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="bg-white rounded-lg p-4 border border-cyan-100 hover:shadow-sm transition-all cursor-pointer"
+               onClick={() => setActiveTab('ai_features')}>
+            <div className="flex items-center gap-3 mb-2">
+              <div className="p-2 bg-green-100 rounded-lg">
+                <span className="text-lg">💬</span>
+              </div>
+              <h4 className="font-medium text-slate-900">AI Coach</h4>
+            </div>
+            <p className="text-sm text-slate-600">Conversational AI guidance for procurement questions</p>
+          </div>
+          
+          <div className="bg-white rounded-lg p-4 border border-cyan-100 hover:shadow-sm transition-all cursor-pointer"
+               onClick={() => setActiveTab('documents')}>
+            <div className="flex items-center gap-3 mb-2">
+              <div className="p-2 bg-purple-100 rounded-lg">
+                <span className="text-lg">📄</span>
+              </div>
+              <h4 className="font-medium text-slate-900">Document AI</h4>
+            </div>
+            <p className="text-sm text-slate-600">Computer vision analysis for automated validation</p>
+          </div>
+          
+          <div className="bg-white rounded-lg p-4 border border-cyan-100 hover:shadow-sm transition-all cursor-pointer"
+               onClick={() => setActiveTab('opportunities')}>
+            <div className="flex items-center gap-3 mb-2">
+              <div className="p-2 bg-blue-100 rounded-lg">
+                <span className="text-lg">🏛️</span>
+              </div>
+              <h4 className="font-medium text-slate-900">Gov Contracts</h4>
+            </div>
+            <p className="text-sm text-slate-600">AI-matched government opportunities</p>
+          </div>
+          
+          <div className="bg-white rounded-lg p-4 border border-cyan-100 hover:shadow-sm transition-all cursor-pointer"
+               onClick={() => setActiveTab('analytics')}>
+            <div className="flex items-center gap-3 mb-2">
+              <div className="p-2 bg-indigo-100 rounded-lg">
+                <span className="text-lg">📈</span>
+              </div>
+              <h4 className="font-medium text-slate-900">Predictive Analytics</h4>
+            </div>
+            <p className="text-sm text-slate-600">Market intelligence and success forecasting</p>
+          </div>
+        </div>
+        
+        <div className="mt-4 flex items-center justify-between">
+          <div className="text-sm text-cyan-700">
+            <strong>Revolutionary Capabilities:</strong> Computer Vision • Natural Language Processing • Behavioral Learning • Predictive Modeling
+          </div>
+          <button 
+            onClick={() => setActiveTab('ai_features')}
+            className="text-cyan-600 hover:text-cyan-700 text-sm font-medium"
+          >
+            Explore AI Features →
+          </button>
+        </div>
+      </div>
+
+      {/* Global Platform Features Showcase - Prominently Displayed */}
+      <div className="bg-gradient-to-r from-indigo-50 to-blue-50 rounded-lg border border-indigo-200 p-6 mb-6">
+        <div className="flex items-center justify-between mb-4">
+          <div className="flex items-center gap-3">
+            <div className="p-2 bg-indigo-100 rounded-lg">
+              <span className="text-xl">🌍</span>
+            </div>
+            <h3 className="text-lg font-semibold text-slate-900">Global Enterprise Features</h3>
+          </div>
+          <span className="bg-indigo-600 text-white px-3 py-1 rounded-full text-sm font-medium">Enterprise Ready</span>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="bg-white rounded-lg p-4 border border-indigo-100 hover:shadow-sm transition-all cursor-pointer"
+               onClick={() => window.location.href = '/compliance/international'}>
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-xl">🇺🇸🇪🇺🇬🇧🇨🇦</span>
+              <h4 className="font-medium text-slate-900">International Compliance</h4>
+            </div>
+            <p className="text-sm text-slate-600">US • EU • UK • Canada procurement frameworks</p>
+          </div>
+          
+          <div className="bg-white rounded-lg p-4 border border-indigo-100 hover:shadow-sm transition-all cursor-pointer"
+               onClick={() => window.location.href = '/industry/verticals'}>
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-xl">🛡️🏥⚡💳</span>
+              <h4 className="font-medium text-slate-900">Industry Verticals</h4>
+            </div>
+            <p className="text-sm text-slate-600">Defense • Healthcare • Energy • FinTech</p>
+          </div>
+          
+          <div className="bg-white rounded-lg p-4 border border-indigo-100 hover:shadow-sm transition-all cursor-pointer"
+               onClick={() => window.location.href = '/blockchain/certificates'}>
+            <div className="flex items-center gap-3 mb-2">
+              <span className="text-xl">🔗</span>
+              <h4 className="font-medium text-slate-900">Blockchain Certificates</h4>
+            </div>
+            <p className="text-sm text-slate-600">Tamper-proof credential verification</p>
+          </div>
+        </div>
+      </div>
+
       {/* Global Platform Features Showcase */}
       <div className="bg-gradient-to-r from-indigo-50 to-blue-50 rounded-lg border border-indigo-200 p-6 mb-6">
         <div className="flex items-center justify-between mb-4">
