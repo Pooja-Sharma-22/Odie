@@ -11075,11 +11075,13 @@ export default function App(){
   return (
     <SmartErrorBoundary>
       <DarkModeProvider>
-        <PolarisErrorBoundary>
-          <BrowserRouter>
-            <AppShell />
-          </BrowserRouter>
-        </PolarisErrorBoundary>
+        <BehavioralLearningProvider>
+          <PolarisErrorBoundary>
+            <BrowserRouter>
+              <AppShell />
+            </BrowserRouter>
+          </PolarisErrorBoundary>
+        </BehavioralLearningProvider>
       </DarkModeProvider>
     </SmartErrorBoundary>
   ); 
