@@ -24,28 +24,56 @@ export default function AICoachingInterface() {
     scrollToBottom();
   }, [messages]);
 
-  const initializeCoachingSession = () => {
+  const initializeCoachingSession = async () => {
     const newSessionId = `coach_${me?.id}_${Date.now()}`;
     setSessionId(newSessionId);
     
-    // Load conversation history if available
-    loadConversationHistory(newSessionId);
-    
-    // Add welcome message
-    const welcomeMessage = {
-      id: 'welcome',
-      type: 'ai',
-      content: `Hello! I'm your AI procurement readiness coach. 🤖\n\nI'm here to help you navigate your journey to become procurement-ready. I can assist with:\n\n• Assessment guidance and explanations\n• Step-by-step action plans\n• Compliance requirements\n• Resource recommendations\n• Progress tracking insights\n\nWhat would you like to work on today?`,
-      timestamp: new Date().toISOString(),
-      suggestions: [
-        "Help me understand the assessment process",
-        "What should I focus on first?",
-        "How do I improve my readiness score?",
-        "What are the most important compliance requirements?"
-      ]
-    };
-    
-    setMessages([welcomeMessage]);
+    // Load user assessment data for context
+    try {
+      const assessmentResponse = await axios.get(`${API}/home/client`);
+      const userData = assessmentResponse.data;
+      setUserContext(userData);
+      
+      // Create personalized welcome message based on user data
+      const welcomeMessage = {
+        id: 'welcome',
+        type: 'ai',
+        content: `Hello! I'm your AI procurement readiness coach. 🤖\n\nI can see you're at ${userData.readiness || 0}% overall readiness with ${userData.critical_gaps || 0} critical gaps to address.\n\nI can help you with:\n\n• Assessment guidance and explanations\n• Step-by-step action plans for your gaps\n• Compliance requirements and best practices\n• Resource recommendations tailored to your needs\n• Progress tracking and milestone planning\n\nWhat would you like to work on today?`,
+        timestamp: new Date().toISOString(),
+        suggestions: userData.critical_gaps > 0 ? [
+          "Help me understand my critical gaps",
+          "What should I focus on first?", 
+          "How do I improve my readiness score?",
+          "Find expert help for my gaps"
+        ] : [
+          "Help me understand the assessment process",
+          "What's the best way to maintain my progress?",
+          "How can I prepare for certification?",
+          "Show me advanced opportunities"
+        ]
+      };
+      
+      setMessages([welcomeMessage]);
+      
+    } catch (error) {
+      console.warn('Failed to load user context:', error);
+      
+      // Fallback welcome message
+      const welcomeMessage = {
+        id: 'welcome',
+        type: 'ai',
+        content: `Hello! I'm your AI procurement readiness coach. 🤖\n\nI'm here to help you navigate your journey to become procurement-ready. I can assist with:\n\n• Assessment guidance and explanations\n• Step-by-step action plans\n• Compliance requirements\n• Resource recommendations\n• Progress tracking insights\n\nWhat would you like to work on today?`,
+        timestamp: new Date().toISOString(),
+        suggestions: [
+          "Help me understand the assessment process",
+          "What should I focus on first?",
+          "How do I improve my readiness score?",
+          "What are the most important compliance requirements?"
+        ]
+      };
+      
+      setMessages([welcomeMessage]);
+    }
   };
 
   const loadConversationHistory = async (sessionId) => {
