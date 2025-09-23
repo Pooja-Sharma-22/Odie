@@ -5081,6 +5081,82 @@ function ClientHome(){
             </div>
           )}
 
+          {/* Revolutionary AI Features - Prominent Main Dashboard Section */}
+          <div className="bg-gradient-to-r from-emerald-600 to-cyan-600 text-white rounded-lg p-6 mb-6">
+            <div className="flex items-center justify-between mb-4">
+              <div className="flex items-center gap-4">
+                <div className="p-3 bg-white/20 rounded-lg">
+                  <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 className="text-2xl font-bold mb-1">🤖 Revolutionary AI Assistant</h2>
+                  <p className="opacity-90">Advanced AI tools to accelerate your procurement readiness journey</p>
+                </div>
+              </div>
+              <div className="bg-white/20 backdrop-blur rounded-lg px-4 py-2">
+                <div className="text-sm font-medium">Next-Generation AI</div>
+              </div>
+            </div>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+              <button 
+                className="bg-white/20 backdrop-blur rounded-lg p-4 text-left hover:bg-white/30 transition-all border border-white/30"
+                onClick={() => setActiveTab('ai_features')}
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="text-2xl">💬</span>
+                  <h3 className="font-semibold text-white">AI Coach</h3>
+                </div>
+                <p className="text-white/80 text-sm">Ask questions, get instant guidance, and receive personalized recommendations</p>
+              </button>
+              
+              <button 
+                className="bg-white/20 backdrop-blur rounded-lg p-4 text-left hover:bg-white/30 transition-all border border-white/30"
+                onClick={() => setActiveTab('documents')}
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="text-2xl">📄</span>
+                  <h3 className="font-semibold text-white">Document AI</h3>
+                </div>
+                <p className="text-white/80 text-sm">Upload documents for automatic analysis and compliance validation</p>
+              </button>
+              
+              <button 
+                className="bg-white/20 backdrop-blur rounded-lg p-4 text-left hover:bg-white/30 transition-all border border-white/30"
+                onClick={() => setActiveTab('opportunities')}
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="text-2xl">🏛️</span>
+                  <h3 className="font-semibold text-white">Smart Opportunities</h3>
+                </div>
+                <p className="text-white/80 text-sm">AI-matched government contracts based on your readiness profile</p>
+              </button>
+              
+              <button 
+                className="bg-white/20 backdrop-blur rounded-lg p-4 text-left hover:bg-white/30 transition-all border border-white/30"
+                onClick={() => setActiveTab('analytics')}
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="text-2xl">📈</span>
+                  <h3 className="font-semibold text-white">Predictive Analytics</h3>
+                </div>
+                <p className="text-white/80 text-sm">Success forecasting and market intelligence for strategic planning</p>
+              </button>
+            </div>
+            
+            <div className="mt-4 p-4 bg-white/10 rounded-lg border border-white/20">
+              <div className="flex items-center gap-2 text-white/90 text-sm">
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span className="font-medium">Revolutionary Capabilities:</span>
+                <span>Computer Vision • Natural Language Processing • Behavioral Learning • Predictive Modeling</span>
+              </div>
+            </div>
+          </div>
+
           {activeTab === 'services' && (
             <div>
               <div className="mb-6">
